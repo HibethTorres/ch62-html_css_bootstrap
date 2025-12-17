@@ -1,0 +1,75 @@
+/* Comentatios en CSS */
+/*selector universal - aplica a todos los elementos del documento
+*{
+    background-color: #bd517e;
+}
+*/
+/*Reseteo basico */
+*{
+    margin: 2%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables */
+
+:root{
+    --color-de-acento: #988f1c;
+    --color-de-fondo: #212d11;
+    --color-de-texto: #ffffff;
+    --color-de-titulos: #988f1c;
+    --borde-redondeado: 5%;
+    /* darkred */
+}
+
+body{
+    background-color: var(--color-de-fondo);
+    font-family: 'Pirata One',system-ui;
+    color: var(--color-de-texto);
+   
+}
+
+/* Selector de tipo o etiqueta */
+h1{
+    color: var(--color-de-titulos);
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Como se controla el orden de CSS
+1. Importancia
+2. Especificidad
+3. Orden de las fuentes: hojas estilo externa, estilos en linea, embedido (interno).
+
+Vlores de especificidad, de mayor a menor:
+1. !important - le gana a todos, mayor especificidad, pero rompe las reglas. NO ES UNA BUENA PRACTICA.
+2. Estilos de linea -- Valor de 1000
+3. ID --Valor de 100
+4. Clases, atributos y pseudo-clases -- Valor de 10
+5. Elementos y pseudo-elementos -- Valor de 1
+6. Selector universal, herencia y valores iniciales -- Valor de 0
+*/
+
+/* Selector por ID Vale 100
+#titulo-principal{  
+    font-size: 3em;
+    color: var(--color-de-acento);
+    border: 2px solid var(--color-de-acento);
+    border-radius: var(--borde-redondeado);
+    padding: 10px;
+}
+*/
+
+/*Selector por etiqueta e ID Vale 101
+h1#titulo-principal{   
+    color: greenyellow;
+}
+*/
+
+.listas-ordenadas{
+    font-family: Arial, Helvetica, sans-serif;
+    color: aquamarine;
+    padding: 50px 20px 90px 40px;
+    border: 3px solid darkblue;
+    margin: 100px;
+}

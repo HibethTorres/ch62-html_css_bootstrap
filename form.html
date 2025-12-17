@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/form.css"> <!-- Enlace a hoja de estilos externa -->   
+    <title>Contactanos!</title>
+</head>
+
+<body>
+    <header>
+        <!-- <img src="" alt="Logo de la banda Pierce The Veil"> -->
+        <nav>
+            <ul><!-- Lista desordenada -->
+                <li>A Flair For The Dramatic</li>
+                <li>Selfish Machines</li>
+                <li>Collide With The Sky</li>
+                <li>Misadventures</li>
+                <li>The Jaws of Life</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1> Para recibir colaboraciones o patrocinios, llena este formulario</h1>
+            <form action="https://formsubmit.co/hibeth.torres@gmail.com" method="post"><!-- El valor del atributo action es la url a donde mandaremos la info del formulario -->
+
+                <fieldset> <!-- Organizar en campos las cosas de un formulario -->
+                    <!-- Permite agrupar campos de informacion -->
+                    <legend>Información basica</legend>
+                    
+                    <label for="nombre"> <!-- Atributo for conecta la etiqueta con el input, debe tener el mismo nombre --> 
+                        Nombre(s): <input 
+                                    id="nombre" 
+                                    type="text"  
+                                    placeholder="Blanca" 
+                                    name="nombre"
+                                    required> <!-- Input es elemento de autocierre -->
+                    </label>
+                    
+                    
+
+                    <label for ="apellidos">
+                        Apellidos: <input 
+                                    id="apellidos" 
+                                    type="text" 
+                                    placeholder="Perez" 
+                                    name="apellidos"
+                                    required>
+                    </label>
+                    
+                    
+                    
+                    <label for="correo">
+                        Correo electronico: <input 
+                                            id="correo" 
+                                            type="text" 
+                                            placeholder="blanca@gmail.com"
+                                            name="correo">
+                    </label>
+                    
+                    
+
+                    <label for="telefono">
+                        Telefono: <input 
+                                  type="text" 
+                                  id="telefono" 
+                                  placeholder="+52 123 456 7890"
+                                  name="telefono">
+                    </label>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend> Datos de colaboracion </legend>
+                    <span> ⚠️Si deseas colaborar, tienes que probar que eres un verdadero fan de Pierce The Veil🎸🎵🎧</span>
+                    
+                    <br><br>
+                    
+                    <label for="album">
+                        Numero de album favorito: <input 
+                                                   id="album" 
+                                                   type="number" 
+                                                   min="1" 
+                                                   max="5"
+                                                   name="album"> <!-- Delimitamos el rango de números permitidos con min y max -->
+                    </label>
+                    
+                    <br><br>
+                    
+                    <label for="fecha">
+                        Fecha de colaboracion: <input 
+                                                type="date" 
+                                                id="fecha"
+                                                name="fecha"> <!-- El name no debe ser forzosamente igual al id y for, pero es recomendable y lo mas comun -->
+                    </label>
+                    
+                    <br><br>
+                    
+                    <span> Lugar de colaboracion: </span>
+                    
+                    <br>
+                    
+                    <label for="parque">
+                        <input 
+                        id="parque"
+                        type="radio"
+                        name="lugar-de-colaboracion"> Parque "Plaza de la musica" <!-- El atributo name nos liga a los 3 labels, haciendo que solo 1 sea seleccionable -->
+                    </label>
+                    
+                    <br>
+                    
+                    <label for="auditorio">
+                        <input 
+                        id="auditorio"
+                        type="radio"
+                        name="lugar-de-colaboracion"> Auditorio "Rockea sin parar"
+                    </label>
+                    
+                    <br>
+
+                     <label for="zocalo">
+                        <input 
+                        id="zocalo"
+                        type="radio"
+                        name="lugar-de-colaboracion"> Zocalo
+                    </label>
+                </fieldset>
+
+                <label for="verificacion">
+                    <input 
+                    id="verificacion"
+                    type="checkbox" 
+                    required> Acepto los terminos y condiciones <!-- El checkbox no necesita el atributo for porque no tiene id -->
+                </label>
+
+                <br><br>
+                <!-- Boton con input del tipo submit -->
+                <!-- <input type="submit"> --> <!-- Boton para enviar el formulario -->
+                
+                <!-- Etiqueta semantica para boton -->
+                <button> Enviar 🎸</button>
+
+
+            </form>
+        </section>
+
+    </main>
+
+
+</body>
+
+</html>
